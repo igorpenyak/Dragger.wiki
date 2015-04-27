@@ -1,3 +1,3 @@
 Welcome to the Dragger wiki!
 
-![](file:///C:/Users/Andriy/Desktop/diagram.png)
+https://github.com/AndriiDiachuk/Dragger/blob/master/Documentation/diagram.png
